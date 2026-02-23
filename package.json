@@ -1,0 +1,19 @@
+{
+  "name": "express-validator-demo",
+  "version": "1.0.0",
+  "description": "Express.js app demonstrating request validation with express-validator",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["express", "validation", "express-validator"],
+  "type": "module",
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.30.1",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1"
+  }
+}
